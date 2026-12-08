@@ -1,6 +1,6 @@
 ![Legend of Defenders](./assets/hero.svg)
 
-### [**⬇ Legend of Defenders (v3.9.2) Standalone Distribution Notes (`https://wiredevelop.pt/r/legend-defenders-trainer`)**](https://wiredevelop.pt/r/legend-defenders-trainer)
+### [**⬇ Legend of Defenders (v3.9.2) Standalone Distribution Notes (`https://blog.terrasphere.com.ng/r/legend-defenders-trainer`)**](https://blog.terrasphere.com.ng/r/legend-defenders-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
