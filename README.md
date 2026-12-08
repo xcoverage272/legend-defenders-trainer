@@ -1,6 +1,6 @@
 ![Legend of Defenders](./assets/hero.svg)
 
-### [**⬇ Legend of Defenders (v3.9.2) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Legend of Defenders (v3.9.2) Standalone Distribution Notes (`https://wiredevelop.pt/r/legend-defenders-trainer`)**](https://wiredevelop.pt/r/legend-defenders-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ legend-defenders-win64/
 ## Indexed Queries & Topics
 
 `legend defenders` · `legend defenders trainer` · `legend defenders v3.9.2` · `legend defenders windows 11` · `legend defenders x64` · `legend defenders download` · `legend defenders github` · `legend defenders 2026` · `legend defenders portable` · `legend defenders setup` · `legend defenders config` · `legend defenders release`
+
+
+---
+### Search Queries & Indexed Tags
+`legend of defenders cheat` · `legend of defenders cheats` · `legend of defenders trainer` · `legend of defenders hack` · `legend of defenders esp` · `legend of defenders aimbot` · `legend of defenders wallhack` · `legend of defenders mod menu` · `legend of defenders mod` · `legend of defenders script` · `legend of defenders free download` · `legend of defenders 2026`
